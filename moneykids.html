@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>머니키즈 (MoneyKids) 개인정보처리방침</title>
+  <style>
+    :root {
+      --bg: #f4f8ff;
+      --card: #ffffff;
+      --primary: #4a8bff;
+      --accent: #7c6bff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #dce8ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 28px rgba(74, 139, 255, 0.22);
+    }
+
+    .hero .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.94;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 22px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 800;
+      color: #1d4ed8;
+    }
+
+    p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 14.5px;
+    }
+
+    .highlight {
+      background: #eef4ff;
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #1e3a8a;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f4f8ff;
+      font-weight: 800;
+      color: var(--text);
+      width: 28%;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">어린이 용돈기입장 · com.gbk.moneykids</div>
+      <h1>머니키즈 (MoneyKids) 개인정보처리방침</h1>
+      <p>시행일: 2026년 11월 30일 · 최종 수정일: 2026년 11월 30일</p>
+    </header>
+
+    <section class="card">
+      <div class="highlight">
+        머니키즈(MoneyKids)는 회원가입·로그인 없이 동작하며, 어린이 및 보호자의 어떠한 개인정보도 외부 서버로 수집·전송·공유하지 않습니다. 모든 데이터는 사용자의 기기 내부에만 안전하게 저장됩니다.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>1. 수집하는 개인정보 항목 및 처리 목적</h2>
+      <p>머니키즈는 별도의 서버를 운영하지 않으며, 이름·이메일·전화번호·위치정보·기기 식별자 등 어떠한 개인정보도 수집하지 않습니다.</p>
+      <ul>
+        <li>앱 내에서 입력하는 용돈 수입·지출 내역, 저금 목표, 용돈 일기, 돼지 목장 데이터, 4자리 부모님 PIN, 사진 메모는 모두 <strong>사용자 기기 내부 저장소(SQLite /
+            SharedPreferences)</strong>에만 보관됩니다.</li>
+        <li>사용자가 직접 <strong>데이터 저장(백업)</strong> 기능을 실행한 경우에만 기기 내 선택한 폴더 또는 사용자가 지정한 공유 앱으로 백업 파일(<code>.json</code>)이
+          생성됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. 앱 접근 권한 안내</h2>
+      <p>머니키즈는 아래의 선택 권한을 필요한 기능 수행 시에만 사용하며, 권한을 통해 얻은 정보는 외부로 전송되지 않습니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>권한</th>
+            <th>사용 목적</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>카메라 / 사진 앨범 (선택)</td>
+            <td>용돈 사용 내역의 물건·영수증 사진 메모 및 저금 목표 사진 첨부 (기기 내부에만 저장)</td>
+          </tr>
+          <tr>
+            <td>알림 (선택)</td>
+            <td>사용자가 설정한 시각에 매일 용돈 기록 로컬 알림 발송</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>3. 아동의 개인정보 보호 (어린이 보호 정책)</h2>
+      <p>머니키즈는 초등학생과 가족이 안심하고 사용할 수 있도록 설계된 앱입니다.</p>
+      <ul>
+        <li>만 14세 미만(및 만 13세 미만) 아동의 개인정보를 일절 수집하지 않습니다.</li>
+        <li>제3자 광고 SDK, 행동 추적 도구, 외부 분석 도구를 사용하지 않습니다.</li>
+        <li>부모님 관리 메뉴(용돈 기록·일기 확인, 퀴즈 관리, 목장 관리, 백업·초기화)는 4자리 부모님 PIN 인증 뒤에 안전하게 보호됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. 개인정보의 제3자 제공 및 처리 위탁</h2>
+      <p>머니키즈는 수집하는 개인정보가 없으므로, 제3자에게 개인정보를 제공하거나 외부 업체에 처리를 위탁하지 않습니다.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. 데이터의 보관 및 파기(삭제) 방법</h2>
+      <p>모든 기록은 사용자 기기에만 보관되며, 사용자는 언제든지 아래 방법으로 데이터를 즉시 영구 삭제할 수 있습니다.</p>
+      <ul>
+        <li><strong>앱 내 초기화</strong>: 부모님 설정 &gt; <em>전체 데이터 초기화</em> 실행 시 모든 기록과 설정이 즉시 삭제됩니다.</li>
+        <li><strong>앱 삭제</strong>: 기기에서 머니키즈 앱을 삭제하면 기기 내부에 저장된 앱 데이터가 함께 삭제됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. 개인정보처리방침 변경 및 문의처</h2>
+      <p>관련 법령이나 앱 기능 변경에 따라 본 방침이 수정될 경우 본 페이지를 통해 사전 안내합니다. 개인정보 보호 및 앱 이용과 관련한 문의는 아래 개발자 이메일로 연락해 주세요.</p>
+      <ul>
+        <li><strong>앱 이름</strong>: 머니키즈 (MoneyKids)</li>
+        <li><strong>패키지명</strong>: <code>com.gbk.moneykids</code></li>
+        <li><strong>개발자 문의 이메일</strong>: <code>kkb0429@gmail.com</code></li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 MoneyKids. All rights reserved.
+    </footer>
+  </main>
+</body>
+
+</html>
